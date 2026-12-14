@@ -111,7 +111,7 @@ def foot(rel, ar_path):
 </div>
 <p>Prices and details on this site were collected from the companies' official pages on {CHECKED} and can change at any time. This site is an independent educational guide and is not affiliated with any of the companies mentioned. Any price marked as needing confirmation must be checked by you before subscribing.</p>
 <p>Walkthrough videos are embedded from YouTube and belong to their owners. If a link does not open, tell us and we will fix it.</p>
-<p><a href="{BASE + ar_path}">النسخة العربية</a></p>
+<p><a href="{BASE + ar_path}">عربي</a></p>
 </div></footer>
 <script src="{rel}assets/app.js"></script>
 </body></html>
@@ -133,7 +133,7 @@ def card(p):
     en = EN[p["slug"]]
     blob = " ".join([p["name"], p["en"], en["tagline"], typ(p), MARKET[p["market"]]])
     return f"""<a class="card" href="p/{p['slug']}.html" data-search="{e(blob)}">
-  <div class="top"><h3>{e(p['name'])}</h3><span class="en">{e(p['en'])}</span></div>
+  <div class="top"><h3>{e(p['en'])}</h3></div>
   <p>{e(en['tagline'])}</p>
   <div class="chips">{chips(p)}<span class="chip gold">{e(price_badge(p))}</span></div>
   <span class="go">Open the guide and videos →</span>
@@ -208,12 +208,12 @@ def build_program(p):
     en = EN[p["slug"]]
     rel = "../../"
     ar_path = f"p/{p['slug']}.html"
-    parts = [head(f"{p['en']} ({p['name']}) — setup guide and videos | {SITE}", en["tagline"], rel, ar_path)]
+    parts = [head(f"{p['en']} — setup guide and videos | {SITE}", en["tagline"], rel, ar_path)]
     parts.append(f"""
 <div class="wrap">
 <div class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html#{p['market']}">{e(MARKET[p['market']])}</a> &rsaquo; {e(p['en'])}</div>
 <section class="prog-head">
-  <h1>{e(p['name'])} <span style="color:#5d6b66;font-size:.55em;font-weight:500">{e(p['en'])}</span></h1>
+  <h1>{e(p['en'])}</h1>
   <p class="lead">{e(en['tagline'])}</p>
   <div class="chips">{chips(p)}<span class="chip gold">{e("Published price on the official site" if p['pricing']['confirmed'] else "Priced by quotation — needs confirming")}</span></div>
   <div class="facts">
@@ -301,7 +301,7 @@ def build_compare():
         en = EN[p["slug"]]
         price = en["pricing"]["text"] if p["pricing"]["confirmed"] else "Quote only (needs confirming)"
         parts.append(f"""<tr>
-<td class="name"><a href="p/{p['slug']}.html">{e(p['en'])}</a><div style="font-weight:400;font-size:13px;color:#5d6b66">{e(p['name'])}</div></td>
+<td class="name"><a href="p/{p['slug']}.html">{e(p['en'])}</a></td>
 <td>{e(MARKET[p['market']])}</td>
 <td>{e(typ(p))}</td>
 <td>{e(price)}</td>

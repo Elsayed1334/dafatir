@@ -524,3 +524,68 @@ EN["dynamics-bc"] = {
   ["شرح Business Central — ERP للمبتدئين", "Softchief Technologies", "A simplified explanation for beginners."],
  ],
 }
+
+# --- English video titles, aligned by position with the Arabic lists in data_eg/data_sa/data_shared.
+EN['daftra']["videos"] = [
+  ['The best Arabic accounting program — a general walkthrough of getting started with Daftra', 'Daftra — official channel', 'A good place to start: it covers the main screens and how to begin.'],
+  ['What is Daftra?', 'Daftra — official channel', 'A quick look at the program before you start.'],
+  ['The chart of accounts in Daftra', 'Daftra — official channel', 'The key step before any posting: building the chart of accounts properly.'],
+  ['Hands-on training in Daftra — session two', 'Daftra — official channel', 'A longer hands-on session if you want to go deeper.'],
+]
+EN['aseel']["videos"] = [
+  ['Lesson 1 — becoming a professional financial accountant on Al Aseel Al Dhahabi', 'Al Aseel Al Dhahabi — official channel', 'Starts with the company itself.'],
+  ['Lesson 1 — contracting accounting concepts in Al Aseel Al Dhahabi', 'Al Aseel Al Dhahabi — official channel', 'If you work in contracting, start here.'],
+  ['Downloading and installing Al Aseel Al Dhahabi', 'IBRAHIM ABU MOSABBEH', 'A step-by-step installation walkthrough.'],
+  ['Creating a sales invoice in Al Aseel Al Dhahabi', 'Princess Fawzya', 'A quick hands-on run through the sales cycle.'],
+]
+EN['qoyod']["videos"] = [
+  ['Getting started with Qoyod', 'Qoyod — official channel', 'The best first video: from creating the account to the first invoice.'],
+  ['An introduction to Qoyod, the cloud accounting system', 'Qoyod — official channel', 'A quick overview of the system.'],
+  ['Creating a sales invoice in Qoyod', 'Qoyod — official channel', 'A hands-on run through the sales cycle.'],
+  ['Mastering Qoyod in 5 hours — the full course', 'The Accounting Planet', 'A long course if you want to cover the whole program.'],
+]
+EN['wafeq']["videos"] = [
+  ['Wafeq — the most advanced accounting system', 'Wafeq — official channel', 'An overview from the company.'],
+  ["Understanding the 'Start here' page when setting up a new Wafeq account", 'Wafeq — official channel', 'The first video to watch before any setup.'],
+  ['Setting opening balances for the main accounts in Wafeq', 'Wafeq — official channel', 'The step that decides every report afterwards.'],
+  ['Importing inventory into Wafeq', 'Wafeq — official channel', 'A big time saver if you have many items.'],
+]
+EN['ameen']["videos"] = [
+  ['Al Ameen accounting program — episode 1: the interface and creating the company file', 'E-Accounting & ERP', 'A tidy start: creating the company file.'],
+  ['Al Ameen — episode 3: journal entries and the opening entry', 'E-Accounting & ERP', 'The daily core: entries and the opening balance.'],
+  ['Learning Al Ameen from scratch through to the balance sheet', 'Sami Hirh', 'A fast path from the start to the balance sheet.'],
+  ['Al Ameen accounting in one hour', 'hetlar', 'A quick review if you already know accounting software.'],
+]
+EN['zoho-books']["videos"] = [
+  ['Getting started with Zoho Books — walkthrough', 'Zoho Books — official channel', 'A full official walkthrough from the company, in English.'],
+  ['Zoho Books in 60 minutes — Saudi Arabia', 'Madrar Al Mutakamela', 'An Arabic walkthrough focused on the Saudi market.'],
+  ['Zoho Books — what it can do and how it changes your work', 'Mohamed Al Assaal — Learn with Al Assaal', 'An Arabic introduction for accountants.'],
+  ['Zoho Books — lesson 1: introduction and inventory', 'Aboudy Afandi', 'The first lesson in an Arabic series.'],
+]
+EN['odoo']["videos"] = [
+  ['The accounting module in Odoo from scratch', 'Ahmed Amin', 'The best Arabic starting point for accounting in Odoo.'],
+  ['The Odoo course — setup and linking accounts, inventory, sales and purchases', 'Learn Right — Ahmed Fahmy', 'A full path from setup to linking.'],
+  ['Odoo accounting from start to finish in 8 minutes', 'Gowa Al Souq', 'A quick summary if you are in a hurry.'],
+]
+EN['quickbooks']["videos"] = [
+  ['QuickBooks course in Arabic — episode 1: setup, creating a company and the chart of accounts', 'Mohasib Digital', 'The best organised Arabic start.'],
+  ['QuickBooks explained in full with a complete example in 45 minutes', 'Tarek El Naggar', 'A practical example from beginning to end.'],
+  ['QuickBooks in Arabic — the full sales cycle', 'Mohasib Digital', 'Hands-on with customers and sales.'],
+  ['QuickBooks — an overview', 'SoftWare House — QuickBooks', 'A quick look at the interface.'],
+]
+EN['sap-b1']["videos"] = [
+  ['An overview of SAP Business One', 'm gad', 'A quick Arabic overview of the system.'],
+  ['SAP B1 for beginners in Arabic — system basics', 'Radar Al Ahdath', 'An organised path for beginners.'],
+  ['SAP Business One in Arabic — a supplier reservation invoice', 'BEDAYA ERP Consultants', 'Hands-on with the purchasing cycle.'],
+  ['Learning SAP B1 in Arabic — the modules explained', 'Radar Al Ahdath', "A look at the system's modules."],
+]
+EN['netsuite']["videos"] = [
+  ['What is Oracle NetSuite?', 'Azdan', 'An Arabic introduction from a regional partner.'],
+  ['Oracle NetSuite — procurement management', 'Azdan', 'Hands-on with the purchasing cycle.'],
+  ['Oracle NetSuite — inventory and stock counts', 'Azdan', 'Inventory and counting in NetSuite.'],
+]
+EN['dynamics-bc']["videos"] = [
+  ['An overview of Microsoft Dynamics 365 Business Central', 'Mohamed Abdel Moneim Morsi', 'An Arabic explanation of the system and its goals.'],
+  ['Introduction to Dynamics 365 Business Central training in Arabic', 'meda Sofit Egypt', 'An organised start to training.'],
+  ['Business Central — ERP for beginners', 'Softchief Technologies', 'A simple explanation for beginners.'],
+]
