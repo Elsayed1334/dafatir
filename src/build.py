@@ -7,7 +7,7 @@ from data_shared import PROGRAMS_SHARED
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "دفاتر"
-TAGLINE = "دليل برامج المحاسبة في السوق المصري والسعودي"
+TAGLINE = "تعلّم البرامج المحاسبية"
 BASE = "https://elsayed1334.github.io/dafatir/"
 CHECKED = "١٤ ديسمبر ٢٠٢٦"
 
@@ -38,12 +38,14 @@ def head(title, desc, rel="", extra=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{rel}assets/style.css">
-<link rel="icon" href="{rel}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{rel}assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{rel}assets/apple-touch-icon.png">
+<meta name="theme-color" content="#6c3ce0">
 {extra}
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="brand" href="{rel}index.html">دفاتر<span>.</span></a>
+<a class="brand" href="{rel}index.html"><img class="logo" src="{rel}assets/logo-lockup.png" alt="دفاتر — تعلم البرامج المحاسبية"><span class="tag">تعلّم البرامج المحاسبية</span></a>
 <nav class="main">
 <a href="{rel}index.html#eg">مصر</a>
 <a href="{rel}index.html#sa">السعودية</a>
@@ -264,24 +266,25 @@ PDF_CSS = """
 @page { size: A4; margin: 18mm 16mm 20mm 16mm; }
 * { box-sizing: border-box; }
 body { font-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif; direction: rtl; color:#132420; font-size:12.4pt; line-height:1.85; margin:0; }
-.brandbar { display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #0f6b52; padding-bottom:8px; margin-bottom:14px; }
-.brandbar b { font-size:15pt; color:#0f6b52; }
+.brandbar { display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #6c3ce0; padding-bottom:8px; margin-bottom:14px; }
+.brandbar img { height:32px; }
+.brandbar .tag { font-size:10.5pt; color:#5e5a72; }
 .brandbar span { font-size:10pt; color:#5d6b66; }
 h1 { font-size:22pt; margin:6px 0 2px; }
 .sub { color:#5d6b66; font-size:11.5pt; margin:0 0 12px; }
-h2 { font-size:14pt; color:#0a4f3d; margin:18px 0 8px; padding-bottom:4px; border-bottom:1px solid #dfe4dd; }
+h2 { font-size:14pt; color:#5427c4; margin:18px 0 8px; padding-bottom:4px; border-bottom:1px solid #dfe4dd; }
 h3 { font-size:12.5pt; margin:12px 0 2px; }
 p { margin:0 0 8px; }
 table { width:100%; border-collapse:collapse; margin:8px 0 4px; font-size:11pt; }
 td, th { border:1px solid #dfe4dd; padding:6px 8px; text-align:right; vertical-align:top; }
-th { background:#eef3ee; }
+th { background:#f1eefc; }
 ol, ul { margin:6px 18px 10px 0; padding:0; }
 li { margin-bottom:6px; }
 .step { break-inside: avoid; margin-bottom:10px; }
-.step .n { display:inline-block; width:20px; height:20px; border-radius:50%; background:#0f6b52; color:#fff; text-align:center; font-size:10pt; line-height:20px; margin-left:6px; }
-.note { background:#fdf5e3; border:1px solid #efe0b6; padding:8px 10px; font-size:10.8pt; color:#5f4300; }
+.step .n { display:inline-block; width:20px; height:20px; border-radius:50%; background:#6c3ce0; color:#fff; text-align:center; font-size:10pt; line-height:20px; margin-left:6px; }
+.note { background:#f4fce2; border:1px solid #d8f0a6; padding:8px 10px; font-size:10.8pt; color:#3f6b00; }
 .foot { margin-top:18px; border-top:1px solid #dfe4dd; padding-top:8px; font-size:10pt; color:#5d6b66; }
-a { color:#0a4f3d; text-decoration:none; }
+a { color:#5427c4; text-decoration:none; }
 """
 
 def build_pdf_html(p):
@@ -295,7 +298,7 @@ def build_pdf_html(p):
     if not vids:
         vids = f'<li>{e(p.get("videos_note",""))}</li>'
     return f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{PDF_CSS}</style></head><body>
-<div class="brandbar"><b>دفاتر</b><span>دليل برامج المحاسبة في مصر والسعودية — {CHECKED}</span></div>
+<div class="brandbar"><img src="../../assets/logo-lockup.png" alt="دفاتر"><span class="tag">تعلّم البرامج المحاسبية — {CHECKED}</span></div>
 <h1>{e(p['name'])}</h1>
 <p class="sub">{e(p['en'])} — {e(p['type'])} — {e(MARKET_LABEL[p['market']])}</p>
 <h2>نظرة سريعة</h2>
