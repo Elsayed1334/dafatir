@@ -92,7 +92,7 @@ def head(title, desc, rel, ar_path):
 <a href="{rel}index.html#both">Shared</a>
 <a href="{rel}compare.html">Compare</a>
 <a href="{rel}index.html#support">Support</a>
-<a class="langsw" href="{BASE + ar_path}" hreflang="ar" lang="ar">العربية</a>
+<a class="langsw" href="{BASE + ar_path}" hreflang="ar" lang="ar">عربي</a>
 </nav>
 </div></header>
 """
