@@ -5,6 +5,7 @@
     var cards = Array.prototype.slice.call(document.querySelectorAll('[data-search]'));
     var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
     var none = document.getElementById('noresults');
+    document.querySelectorAll('.count').forEach(function(c){ c.setAttribute('data-orig', c.textContent); });
     q.addEventListener('input', function(){
       var v = q.value.trim().toLowerCase();
       var shown = 0;
@@ -17,6 +18,8 @@
         var any = s.querySelectorAll('[data-search]');
         var visible = Array.prototype.filter.call(any, function(c){ return c.style.display !== 'none'; }).length;
         s.style.display = visible ? '' : 'none';
+        var cnt = s.querySelector('.count');
+        if (cnt) cnt.textContent = v ? (visible + ' نتيجة') : cnt.getAttribute('data-orig');
       });
       if (none) none.style.display = shown ? 'none' : '';
     });
