@@ -9,6 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "دفاتر"
 TAGLINE = "تعلّم البرامج المحاسبية"
 BASE = "https://elsayed1334.github.io/dafatir/"
+CUR = "index.html"  # path of the page being built, for hreflang
 CHECKED = "١٤ ديسمبر ٢٠٢٦"
 
 SECTIONS = [
@@ -24,12 +25,18 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 def head(title, desc, rel="", extra=""):
+    ar_url = BASE + CUR
+    en_url = BASE + "en/" + CUR
     return f"""<!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
+<link rel="canonical" href="{ar_url}">
+<link rel="alternate" hreflang="ar" href="{ar_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="x-default" href="{ar_url}">
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -52,6 +59,7 @@ def head(title, desc, rel="", extra=""):
 <a href="{rel}index.html#both">مشتركة</a>
 <a href="{rel}compare.html">المقارنة</a>
 <a href="{rel}index.html#support">دعم الموقع</a>
+<a class="langsw" href="{BASE}en/{CUR}" hreflang="en" lang="en">English</a>
 </nav>
 </div></header>
 """
@@ -92,6 +100,8 @@ def card(p):
 </a>"""
 
 def build_index():
+    global CUR
+    CUR = "index.html"
     nvid = sum(len(p.get("videos") or []) for p in ALL)
     parts = [head(f"{SITE} — {TAGLINE}", "دليل عربي لبرامج المحاسبة في مصر والسعودية: خطوات العمل، ملف PDF لكل برنامج، وفيديوهات شرح موثقة.", "")]
     hero = """
@@ -150,6 +160,8 @@ def video_block(p):
     return "".join(out)
 
 def build_program(p):
+    global CUR
+    CUR = "p/" + p["slug"] + ".html"
     rel = "../"
     parts = [head(f"{p['name']} — دليل التشغيل والفيديوهات | {SITE}", p["tagline"], rel)]
     price_badge = 'سعر معلن على الموقع الرسمي' if p["pricing"]["confirmed"] else 'السعر بعرض سعر — يحتاج تأكيد'
@@ -229,6 +241,8 @@ def build_program(p):
     open(os.path.join(ROOT, "p", p["slug"] + ".html"), "w", encoding="utf-8").write("".join(parts))
 
 def build_compare():
+    global CUR
+    CUR = "compare.html"
     parts = [head(f"مقارنة برامج المحاسبة | {SITE}", "مقارنة سريعة بين برامج المحاسبة في مصر والسعودية: النوع، السعر المعلن، نقاط القوة، والأنسب لمين.", "")]
     parts.append("""<div class="wrap">
 <div class="crumbs"><a href="index.html">الرئيسية</a> ← المقارنة</div>
