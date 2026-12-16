@@ -1,0 +1,18 @@
+{
+  "name": "دفاتر — تعلّم البرامج المحاسبية",
+  "short_name": "دفاتر",
+  "description": "دليل عربي لبرامج المحاسبة في مصر والسعودية: خطوات العمل، ملف PDF لكل برنامج، وفيديوهات شرح موثقة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f6fe",
+  "theme_color": "#6c3ce0",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
