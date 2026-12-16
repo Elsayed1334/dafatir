@@ -55,6 +55,8 @@ def typ(p):
     return TYPES.get(p["type"], p["type"])
 
 
+TAP44 = """<style id="tap44">@media (max-width:640px){button,[role=button],.btn,.chip,.tab,.icon-btn,.iconbtn,.fav,.fav-btn,.qact,.cat-chip,.tag,.l,.q,.mini,.mini-wa,.tool,.tpl,.sw,.ico,.x,.copy,.lang,.lang-btn,.langsw,.cpb,.theme-btn,.prod-store,.link-more,.offer-meta,.btn-sm,.btn.sm,.btn.ghost,.btn.gold,.btn.primary,.btn.s,.on,.rm-b,.rm-x,.pb,.js-copyrss{min-height:44px;display:inline-flex;align-items:center;justify-content:center}button,.icon-btn,.iconbtn,.fav,.fav-btn,.x,.ico,.tool,.sw,.copy,.lang,.lang-btn,.theme-btn,.lang-toggle,.mini,.mini-wa,.qact,.rm-b,.rm-x{min-width:44px}}</style>"""
+
 def head(title, desc, rel, ar_path):
     en_path = BASE + "en/" + ar_path
     return f"""<!doctype html>
@@ -82,6 +84,7 @@ def head(title, desc, rel, ar_path):
 <link rel="apple-touch-icon" href="{rel}assets/apple-touch-icon.png">
 <meta name="theme-color" content="#6c3ce0">
 <script src="https://elsayed1334.github.io/ads/ads.js" defer></script>
+{TAP44}
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -194,7 +197,7 @@ def video_block(p):
         vid_id = ar_vids[i]["id"] if i < len(ar_vids) else ""
         out.append(f"""<div class="video">
   <div class="thumb" data-video="{e(vid_id)}" role="button" tabindex="0" aria-label="Play the video">
-    <img src="../assets/thumbs/{e(vid_id)}.jpg" alt="{e(v[0])}" loading="lazy">
+    <img src="../../assets/thumbs/{e(vid_id)}.jpg" alt="{e(v[0])}" loading="lazy">
     <div class="play"><span>▶</span></div>
   </div>
   <div class="meta"><b>{e(v[0])}</b><small>{e(v[1])}</small><div><small>{e(v[2])}</small></div>
@@ -265,7 +268,7 @@ def build_program(p):
   <h2>PDF to download</h2>
   <div class="pdf-cta">
     <a class="btn" href="../pdf/{p['slug']}.pdf" download>Download the file (PDF)</a>
-    <span class="note">The PDF has the same steps in detail, the reports and the common mistakes. It opens on phone and computer. The PDF is in Arabic.</span>
+    <span class="note">The PDF has the same steps in detail, the reports and the common mistakes. It opens on phone and computer. This PDF is in English.</span>
   </div>
 </div>
 
