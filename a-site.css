@@ -1,0 +1,12 @@
+/* ===== هوية A على دفاتر ===== */
+:root{
+  --bg:#f7f3e9; --ink:#1d2a24; --muted:#5a6a61; --line:#e3dbc9;
+  --brand:#0b6b4f; --brand-d:#084f3b; --lime:#d9c08a; --lime-ink:#5a4300;
+  --card:#fffdf8; --soft:#f3ead6; --radius:14px;
+}
+body.v-a{ background:#f7f3e9; color:#1d2a24; font-family:"Cairo","Noto Sans Arabic","Segoe UI",system-ui,sans-serif; }
+body.v-a header.site{ background:rgba(255,253,248,.97); border-bottom:1px solid #e3dbc9; }
+body.v-a .hero h1 em{ color:#0b6b4f; background:linear-gradient(transparent 62%, #e7d9b4 62%); }
+body.v-a .chip{ background:#efe8d8 !important; color:#0b6b4f !important; border-color:#e3dbc9 !important; }
+body.v-a .chip.gold{ background:#f3ead6 !important; color:#5a4300 !important; border-color:#e3dbc9 !important; }
+body.v-a .chip.cloud, body.v-a .chip.desk{ background:#f3ead6 !important; color:#5a6a61 !important; border-color:#e3dbc9 !important; }
